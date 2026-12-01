@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f1f1;
+    color: #171717;
+}
+
+header {
+    background-color: #701518;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+}
+
+header img {
+    width: 200px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #701518;
+    font-family: Georgia, serif;
+}
+
+#achievements {
+    background-color: #eeeeee;
+}
+
+#quote {
+    background-color: #0c0b0b;
+    color: white;
+    text-align: center;
+}
+
+footer {
+    background-color: #701518;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
