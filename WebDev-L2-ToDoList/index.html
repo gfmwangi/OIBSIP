@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>My To-Do List</h1>
+        <p>Stay organised and get things done.</p>
+        <div class="task-input">
+            <input type="text" id="taskInput" placeholder="Enter a task" aria-label="Enter a task">
+            <button id="addButton" type="button">Add Task</button>
+        </div>
+
+        <section class="task-section" aria-labelledby="pendingHeading">
+            <h2 id="pendingHeading">Pending Tasks</h2>
+            <p class="task-count" aria-live="polite"><span id="pendingCount">0</span> pending</p>
+            <ul id="pendingTaskList" class="task-list" aria-label="Pending tasks"></ul>
+        </section>
+
+        <section class="task-section" aria-labelledby="completedHeading">
+            <h2 id="completedHeading">Completed Tasks</h2>
+            <p class="task-count" aria-live="polite"><span id="completedCount">0</span> completed</p>
+            <ul id="completedTaskList" class="task-list" aria-label="Completed tasks"></ul>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
