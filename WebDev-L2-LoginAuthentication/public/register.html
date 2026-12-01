@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | Account Access</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js" defer></script>
+</head>
+<body>
+    <main class="auth-card">
+        <a class="brand" href="/">Account Access</a>
+        <p class="eyebrow">GET STARTED</p>
+        <h1>Create your account</h1>
+        <p class="intro">A few details are all you need to get started.</p>
+
+        <form id="registerForm">
+            <label for="fullName">Full name</label>
+            <input id="fullName" name="fullName" type="text" autocomplete="name" maxlength="100" required>
+
+            <label for="registerEmail">Email address</label>
+            <input id="registerEmail" name="email" type="email" autocomplete="email" maxlength="254" required>
+
+            <label for="registerPassword">Password</label>
+            <input id="registerPassword" name="password" type="password" autocomplete="new-password" minlength="8" required>
+            <p class="hint">Use at least 8 characters and include a number.</p>
+
+            <p id="registerMessage" class="message" aria-live="polite"></p>
+            <button type="submit">Register</button>
+        </form>
+
+        <p class="form-footer">Already have an account? <a href="/">Log in</a></p>
+    </main>
+</body>
+</html>

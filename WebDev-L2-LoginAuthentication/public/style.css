@@ -1,0 +1,165 @@
+:root {
+    font-family: Arial, sans-serif;
+    color: #202b3c;
+    background: #f2f5fa;
+    font-synthesis: none;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px;
+    place-items: center;
+}
+
+a {
+    color: #315ed0;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.auth-card,
+.dashboard-card {
+    width: min(100%, 440px);
+    padding: 36px;
+    border: 1px solid #e4e9f1;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 16px 45px rgb(34 53 84 / 9%);
+}
+
+.brand {
+    display: inline-block;
+    margin-bottom: 32px;
+    color: #202b3c;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.eyebrow {
+    margin: 0 0 10px;
+    color: #315ed0;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(1.7rem, 5vw, 2rem);
+    line-height: 1.2;
+}
+
+.intro {
+    margin: 12px 0 28px;
+    color: #667085;
+    line-height: 1.5;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin: 0 0 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 12px 13px;
+    border: 1px solid #ccd4e0;
+    border-radius: 8px;
+    color: inherit;
+    font: inherit;
+}
+
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #9db5ff;
+    outline-offset: 2px;
+}
+
+button {
+    padding: 12px 16px;
+    border: 0;
+    border-radius: 8px;
+    background: #315ed0;
+    color: white;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+}
+
+button:hover {
+    background: #244ba9;
+}
+
+.hint {
+    margin: -12px 0 18px;
+    color: #667085;
+    font-size: 0.82rem;
+}
+
+.message {
+    min-height: 1.3em;
+    margin: 0 0 12px;
+    color: #b42318;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.message.success {
+    color: #157347;
+}
+
+.form-footer {
+    margin: 24px 0 0;
+    color: #667085;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.dashboard-card {
+    width: min(100%, 620px);
+}
+
+.dashboard-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.secondary-button {
+    padding: 9px 13px;
+    background: #eef2fa;
+    color: #263b67;
+}
+
+.secondary-button:hover {
+    background: #e0e8f7;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 16px;
+    }
+
+    .auth-card,
+    .dashboard-card {
+        padding: 26px 22px;
+    }
+}
